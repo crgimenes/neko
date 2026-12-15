@@ -3,7 +3,7 @@ module github.com/crgimenes/neko
 go 1.27.5
 
 require (
-	github.com/crgimenes/filo v0.1.5
+	github.com/crgimenes/filo v0.1.6
 	github.com/hajimehoshi/ebiten/v2 v2.10.7
 )
 
